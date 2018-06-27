@@ -1,6 +1,6 @@
 # Welcome to the _"CalculatorReturnValue"_ wiki!
 ## Overview
-A simple calculator application that can add, subtract, multiply and divide. Built with C#, created by Open-Colleges and changes committed by the user Bchap64.
+A simple calculator application that can add, subtract, multiply and divide. Built with C# and created by Open-Colleges. Due to found issues the program repository was forked and issues resolved by the user Bchap64.
 ***
 ## Changes
 The program has being updated as of _27/06/2018_, with the following changes:
